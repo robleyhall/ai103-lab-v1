@@ -1,0 +1,5 @@
+Azure AI Foundry is a comprehensive platform for building, deploying, and managing AI applications.
+It provides access to large language models, embeddings, and various AI services.
+Foundry enables developers to create intelligent applications using state-of-the-art AI models.
+Key features include model deployment, agent orchestration, and integrated tooling.
+The platform supports multiple programming languages and provides both REST APIs and SDKs.

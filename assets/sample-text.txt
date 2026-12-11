@@ -1,0 +1,11 @@
+Microsoft was founded by Bill Gates and Paul Allen in 1975 in Albuquerque, New Mexico.
+The company is headquartered in Redmond, Washington, and develops software, cloud services,
+and AI solutions including Azure AI Foundry and GitHub Copilot.
+
+Azure AI Foundry provides access to state-of-the-art AI models and services.
+Key personnel include Satya Nadella (CEO) and Kevin Scott (CTA).
+The company operates data centers worldwide, including regions in the United States,
+Europe, and Asia Pacific.
+
+Recent developments include partnerships with OpenAI and the integration of
+large language models into Microsoft products across the enterprise.
