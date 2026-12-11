@@ -1,0 +1,71 @@
+MIT License
+
+Copyright (c) 2026 AI-103 Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ADDITIONAL TERMS FOR AI-103 LAB:
+
+This lab is provided for educational purposes as part of AI-103 certification preparation.
+
+DISCLAIMER:
+- This lab uses Azure AI services that may incur costs
+- Users are responsible for monitoring and managing their Azure costs
+- Always clean up resources when not in use
+- Review Azure pricing before deploying resources
+
+EDUCATIONAL USE:
+- This lab is designed for learning Azure AI services
+- Exercises are provided for hands-on practice
+- Users should verify all code and configurations
+- Not for production use without proper review
+
+AZURE SERVICES:
+- This lab uses various Azure AI services
+- Users must have appropriate Azure subscription
+- Users are responsible for complying with Azure terms of service
+- Users must comply with all applicable laws and regulations
+
+NO WARRANTY:
+- This lab is provided "as is" without warranty of any kind
+- Users assume all risk associated with using this lab
+- No guarantee that all exercises will work in all environments
+- Users should test thoroughly before relying on any code
+
+FEEDBACK:
+- Feedback and improvements are welcome
+- Please report issues and suggestions
+- Contributions are appreciated
+
+---
+
+For questions about this lab:
+1. Check the TROUBLESHOOTING.md guide
+2. Review exercise documentation
+3. Consult Microsoft documentation
+4. Contact Azure support for Azure-specific issues
+
+For questions about Azure AI services:
+- https://learn.microsoft.com/en-us/azure/ai-services/
+- https://docs.microsoft.com/en-us/azure/ai-foundry/
+
+For AI-103 certification information:
+- https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/
