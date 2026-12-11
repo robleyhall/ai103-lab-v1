@@ -2,6 +2,8 @@
 
 Based on John Savill's AI-103 Study Cram Session
 
+**Built with:** Qwen4-35B-A3B (ddalcu/Qwen4-35B-A3B-MLX-Serve-8bit) via MLX-Serve
+
 ## Overview
 
 This lab provides hands-on experience with Azure AI services, Microsoft Foundry, and agent development for the AI-103 certification exam. You'll deploy real Azure resources, build AI applications, and practice the skills measured on the exam.
